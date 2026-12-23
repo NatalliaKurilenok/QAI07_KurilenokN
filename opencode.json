@@ -8,7 +8,7 @@
         "type": "local",
         "command": ["npx", "-y", "@qase/mcp-server"],
         "environment": {
-          "QASE_API_TOKEN": "bb9842dd0b301b5312b026c841c4c0d8c0065a21f0100bc0e9a8c6401ae5c9eb"
+          "QASE_API_TOKEN": ""
         }
       }
     }
